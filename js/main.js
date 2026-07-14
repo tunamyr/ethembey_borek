@@ -39,6 +39,9 @@
   // --- mouse / scroll parallax ---
   const depthEls = Array.from(document.querySelectorAll('[data-depth]'));
   const sdepthEls = Array.from(document.querySelectorAll('[data-sdepth]'));
+  const footer = document.getElementById('eb-footer');
+  const footerLogo = document.getElementById('eb-footer-logo');
+  const fdepthEls = footer ? Array.from(footer.querySelectorAll('[data-fdepth]')) : [];
   let mx = 0, my = 0, tx = 0, ty = 0;
 
   window.addEventListener('mousemove', (e) => {
@@ -57,6 +60,20 @@
     for (const el of sdepthEls) {
       const d = parseFloat(el.dataset.sdepth) || 0;
       el.style.transform = `translate3d(0,${(sy * d * motion).toFixed(2)}px,0)`;
+    }
+    if (footer) {
+      const r = footer.getBoundingClientRect();
+      const vh = window.innerHeight;
+      const p = Math.max(0, Math.min(1, (vh - r.top) / (vh + r.height)));
+      for (const el of fdepthEls) {
+        const d = parseFloat(el.dataset.fdepth) || 0;
+        el.style.transform = `translate3d(0,${((0.5 - p) * d * 220 * motion).toFixed(2)}px,0)`;
+      }
+      if (footerLogo) {
+        const s = 0.8 + Math.min(1, p * 2) * 0.2 * motion + (1 - motion) * 0.2;
+        const rot = (0.5 - p) * 10 * motion;
+        footerLogo.style.transform = `perspective(800px) rotateX(${rot.toFixed(2)}deg) scale(${Math.min(1, s).toFixed(3)})`;
+      }
     }
     requestAnimationFrame(loop);
   }
