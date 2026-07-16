@@ -5,7 +5,33 @@
 
   // --- nav background on scroll ---
   const nav = document.getElementById('eb-nav');
+  // --- scroll-driven timeline fill ("Tezgâhın Ritüeli") ---
+  const timeline = document.getElementById('eb-timeline');
+  const timelineFill = document.getElementById('eb-tl-fill');
+  const timelineSteps = timeline ? Array.from(timeline.querySelectorAll('[data-tl-step]')) : [];
+  function updateTimeline() {
+    if (!timeline) return;
+    const r = timeline.getBoundingClientRect();
+    const anchor = window.innerHeight * 0.62;
+    const reach = Math.max(0, Math.min(r.height, anchor - r.top));
+    if (timelineFill) timelineFill.style.height = reach.toFixed(1) + 'px';
+    timelineSteps.forEach((step) => {
+      const dot = step.querySelector('[data-tl-dot]');
+      const num = step.querySelector('[data-tl-num]');
+      const on = (step.getBoundingClientRect().top - r.top) + 21 <= reach;
+      if (dot) {
+        dot.style.background = on ? 'var(--eb-gold)' : 'var(--eb-bg2)';
+        dot.style.boxShadow = on ? '0 0 0 5px rgba(201,162,100,.18), 0 0 16px rgba(201,162,100,.55)' : 'none';
+        dot.style.transform = on ? 'scale(1.15)' : 'scale(1)';
+      }
+      if (num) num.style.color = on ? 'var(--eb-gold)' : 'var(--eb-stroke)';
+      step.style.opacity = on ? '1' : '.45';
+      step.style.transition = 'opacity .6s';
+    });
+  }
+
   function onScroll() {
+    updateTimeline();
     if (!nav) return;
     const on = window.scrollY > 40;
     nav.style.background = on ? 'var(--eb-navbg)' : 'transparent';
@@ -15,6 +41,40 @@
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+
+  // --- mobile burger menu ---
+  const burger = document.getElementById('eb-burger');
+  const mobileMenu = document.getElementById('eb-mobile-menu');
+  if (burger && mobileMenu) {
+    const setMenu = (open) => {
+      burger.classList.toggle('eb-open', open);
+      mobileMenu.classList.toggle('eb-open', open);
+      burger.setAttribute('aria-expanded', String(open));
+    };
+    burger.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('eb-open')));
+    mobileMenu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+  }
+
+  // --- open / closed status ---
+  const openStatus = document.getElementById('eb-open-status');
+  const openDot = document.getElementById('eb-open-dot');
+  const openPulse = document.getElementById('eb-open-pulse');
+  const openLabel = document.getElementById('eb-open-label');
+  function updateOpenStatus() {
+    if (!openStatus) return;
+    const now = new Date();
+    const h = now.getHours() + now.getMinutes() / 60;
+    const isOpen = h >= 7 && h < 17;
+    const color = isOpen ? '#8FD6A8' : '#E0A98F';
+    const border = isOpen ? 'rgba(143,214,168,.4)' : 'rgba(224,169,143,.4)';
+    openStatus.style.borderColor = border;
+    openStatus.style.color = color;
+    if (openDot) openDot.style.background = color;
+    if (openPulse) openPulse.style.borderColor = color;
+    if (openLabel) openLabel.textContent = isOpen ? 'Şu an açık' : "Şu an kapalı — 07.00'de açılır";
+  }
+  updateOpenStatus();
+  setInterval(updateOpenStatus, 60000);
 
   // --- reveal on scroll ---
   const revealEls = document.querySelectorAll('[data-reveal]');

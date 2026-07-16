@@ -3,13 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ethembey Börek — Antalya | Kahvaltı &amp; Börek</title>
-<meta name="description" content="Ethembey Börek, Antalya'da her sabah 07.00'de taze çıkan Adana usulü peynirli börek, kıymalı su böreği ve kiloluk börek sunar. Her gün 07.00–16.00.">
+<title>Ethembey Börek — Antalya · Adana Usulü Börek &amp; Kahvaltı</title>
+<meta name="description" content="Antalya'nın börek dükkânı Ethembey Börek. Adana usulü peynirli börek, kıymalı su böreği, kiloyla pişmiş börek. Her gün 07.00–17.00. Yemeksepeti'nden sipariş verin.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ethembey Börek">
+<meta property="og:title" content="Ethembey Börek — Antalya · Adana Usulü Börek">
+<meta property="og:description" content="Her sabah 07.00'de fırından taze. Adana usulü peynirli, kıymalı su böreği, kiloyla börek. Yemeksepeti'nden sipariş verin.">
+<meta property="og:image" content="https://images.deliveryhero.io/image/fd-tr/products/6946977.jpg?width=1200&height=630">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ethembey Börek — Antalya">
+<meta name="twitter:description" content="Adana usulü peynirli börek, kıymalı su böreği. Her gün 07.00–17.00.">
+<meta name="twitter:image" content="https://images.deliveryhero.io/image/fd-tr/products/6946977.jpg?width=1200&height=630">
+<link rel="icon" type="image/png" href="assets/logo-white.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+<div class="eb-intro">
+  <img src="assets/logo-white.png" alt="" class="eb-intro-logo">
+</div>
 
 <div id="eb-nav">
   <div class="eb-nav-inner">
@@ -17,13 +32,26 @@
       <img src="assets/logo-white.png" alt="Ethembey Börek logo" class="eb-nav-logo">
       <span class="eb-brand-name">Ethembey Börek</span>
     </a>
-    <div class="eb-nav-links">
+    <div class="eb-nav-links eb-desknav">
       <a href="#hikaye" class="eb-navlink eb-nav-item">Hikâye</a>
       <a href="#borekler" class="eb-navlink eb-nav-item">Börekler</a>
       <a href="#ziyaret" class="eb-navlink eb-nav-item">Ziyaret</a>
     </div>
-    <a href="https://www.yemeksepeti.com/restaurant/zjxk/ethembey-borek-dukkani-zjxk" target="_blank" rel="noopener" class="eb-btn-gold-nav eb-btn-nav">Sipariş Ver</a>
+    <div class="eb-nav-actions">
+      <a href="https://www.yemeksepeti.com/restaurant/zjxk/ethembey-borek-dukkani-zjxk" target="_blank" rel="noopener" class="eb-btn-gold-nav eb-btn-nav eb-desknav">Sipariş Ver</a>
+      <button id="eb-burger" class="eb-burger" aria-label="Menü" aria-expanded="false">
+        <span class="eb-burger-bar eb-burger-bar-top"></span>
+        <span class="eb-burger-bar eb-burger-bar-bot"></span>
+      </button>
+    </div>
   </div>
+</div>
+
+<div id="eb-mobile-menu" class="eb-mobile-menu">
+  <a href="#hikaye" class="eb-mobile-link">Hikâye</a>
+  <a href="#borekler" class="eb-mobile-link">Börekler</a>
+  <a href="#ziyaret" class="eb-mobile-link">Ziyaret</a>
+  <a href="https://www.yemeksepeti.com/restaurant/zjxk/ethembey-borek-dukkani-zjxk" target="_blank" rel="noopener" class="eb-btn-gold eb-btn-lg eb-mobile-order">Sipariş Ver</a>
 </div>
 
 <div id="top" class="eb-hero">
@@ -42,41 +70,44 @@
       </div>
       <div data-reveal data-reveal-delay="420" class="eb-hours-inline">
         <span class="eb-dot"></span>
-        <span>Her gün 07.00 – 16.00</span>
+        <span>Her gün 07.00 – 17.00</span>
       </div>
     </div>
     <div class="eb-hero-art">
-      <div data-depth="12" class="eb-ring-wrap">
-        <div class="eb-ring"></div>
+      <div data-depth="14" class="eb-hero-orbit-wrap">
+        <div class="eb-hero-orbit">
+          <div class="eb-hero-orbit-ring"></div>
+          <span class="eb-hero-orbit-dot eb-hero-orbit-dot-main"></span>
+          <span class="eb-hero-orbit-dot eb-hero-orbit-dot-2"></span>
+          <span class="eb-hero-orbit-dot eb-hero-orbit-dot-3"></span>
+        </div>
       </div>
-      <div data-depth="28" class="eb-hero-main-photo-wrap">
+      <div data-depth="8" class="eb-hero-ring2-wrap">
+        <div class="eb-hero-ring2"></div>
+      </div>
+      <div data-depth="26" class="eb-hero-photo-wrap">
         <div class="eb-float">
-          <div class="eb-hero-main-photo">
-            <img src="https://images.deliveryhero.io/image/fd-tr/products/6946977.jpg?width=800&amp;height=800" alt="Peynirli börek tepsisi">
+          <div class="eb-hero-photo">
+            <img src="https://images.deliveryhero.io/image/fd-tr/products/6946977.jpg?width=900&amp;height=900" alt="Peynirli börek tepsisi">
+            <div class="eb-hero-photo-shine"></div>
           </div>
         </div>
       </div>
-      <div data-depth="50" class="eb-hero-badge-photo-1">
-        <div class="eb-float-sm">
-          <div class="eb-hero-badge-photo">
-            <img src="https://images.deliveryhero.io/image/fd-tr/Products/34115327.jpg?width=300&amp;height=300" alt="Simit">
-          </div>
+      <div data-depth="6" class="eb-hero-textring-wrap">
+        <div class="eb-hero-textring">
+          <svg viewBox="0 0 200 200" class="eb-hero-textring-svg">
+            <defs><path id="eb-circpath" d="M 100,100 m -92,0 a 92,92 0 1,1 184,0 a 92,92 0 1,1 -184,0"></path></defs>
+            <text class="eb-hero-textring-text">
+              <textPath href="#eb-circpath">Adana Usulü Peynirli ✦ Her Sabah 07.00'de Taze ✦ Ethembey Börek · Antalya ✦</textPath>
+            </text>
+          </svg>
         </div>
       </div>
-      <div data-depth="64" class="eb-hero-badge-photo-2">
-        <div class="eb-float-sm eb-float-sm--slow">
-          <div class="eb-hero-badge-photo">
-            <img src="https://images.deliveryhero.io/image/fd-tr/products/34115331.jpg?width=300&amp;height=300" alt="Peynirli poğaça">
-          </div>
-        </div>
-      </div>
-      <div data-depth="40" class="eb-hero-pill-wrap">
+      <div data-depth="44" class="eb-hero-pill-wrap">
         <div class="eb-float-sm eb-float-sm--pill">
           <div class="eb-hero-pill">✦ Peynirli · Adana Usulü</div>
         </div>
       </div>
-      <div data-depth="70" class="eb-dot-lg"></div>
-      <div data-depth="34" class="eb-dot-sm"></div>
     </div>
   </div>
 </div>
@@ -100,7 +131,8 @@
   </div>
 </div>
 
-<div id="hikaye" class="eb-section eb-section--alt">
+<div id="hikaye" class="eb-section eb-section--alt eb-section--numbered">
+  <div aria-hidden="true" class="eb-section-numeral eb-section-numeral--right">01</div>
   <div class="eb-story-wrap">
     <div data-reveal class="eb-story-photo-col">
       <div class="eb-story-frame"></div>
@@ -109,9 +141,6 @@
           <img src="https://images.deliveryhero.io/image/fd-tr/Products/6946939.jpg?width=900&amp;height=1100" alt="Kıymalı su böreği">
         </div>
       </div>
-      <div class="eb-story-badge">
-        <img src="https://images.deliveryhero.io/image/fd-tr/LH/zjxk-listing.jpg?width=300" alt="Ethembey Börek logosu">
-      </div>
     </div>
     <div class="eb-story-copy">
       <div data-reveal class="eb-kicker">
@@ -119,7 +148,7 @@
         <span>01 — Hikâye</span>
       </div>
       <h2 data-reveal data-reveal-delay="100" class="eb-h2">Sabah 07.00'de fırından çıkan <em>ilk tepsi.</em></h2>
-      <p data-reveal data-reveal-delay="180" class="eb-p">Ethembey Börek, Antalya'da bir mahalle börekçisi. Tezgâhın arkasında her sabah aynı ritüel: yufka, peynir ve sabır. Tepsiler sıcak sıcak vitrine çıkar, gün 16.00'da kapanır.</p>
+      <p data-reveal data-reveal-delay="180" class="eb-p">Ethembey Börek, Antalya'da bir mahalle börekçisi. Tezgâhın arkasında her sabah aynı ritüel: yufka, peynir ve sabır. Tepsiler sıcak sıcak vitrine çıkar, gün 17.00'de kapanır.</p>
       <p data-reveal data-reveal-delay="260" class="eb-p">Peynirlisi Adana usulü, su böreği kıymalı ve kat kat. Evde ağırlayacaklar için pişmiş börek kiloyla da hazırlanır — 500 gram ya da 1 kilo, tepsiden doğruca sofraya.</p>
       <div data-reveal data-reveal-delay="300" class="eb-quote">
         <span class="eb-quote-mark">&quot;</span>
@@ -127,13 +156,59 @@
       </div>
       <div data-reveal data-reveal-delay="340" class="eb-story-links">
         <a href="https://www.instagram.com/ethembeyborek/" target="_blank" rel="noopener" class="eb-btn-outline eb-btn-lg-outline">Instagram'da Gör</a>
-        <span class="eb-story-hours">Pazartesi – Pazar · 07.00 – 16.00</span>
+        <span class="eb-story-hours">Pazartesi – Pazar · 07.00 – 17.00</span>
       </div>
     </div>
   </div>
 </div>
 
-<div id="borekler" class="eb-section">
+<div class="eb-timeline-section">
+  <div class="eb-timeline-wrap">
+    <div data-reveal class="eb-kicker eb-timeline-kicker">
+      <span class="eb-kicker-line"></span>
+      <span>Tezgâhın Ritüeli</span>
+    </div>
+    <div id="eb-timeline" class="eb-timeline">
+      <div class="eb-timeline-track"></div>
+      <div id="eb-tl-fill" class="eb-timeline-fill"></div>
+      <div class="eb-timeline-steps">
+        <div data-tl-step class="eb-tl-step">
+          <span data-tl-dot class="eb-tl-dot"></span>
+          <div class="eb-tl-row">
+            <span data-tl-num class="eb-tl-num">04.30</span>
+            <div class="eb-tl-body">
+              <div class="eb-tl-title">Yufka açılır</div>
+              <div class="eb-tl-desc">Gece yarısından sonra hamur dinlenir, şafakta oklava işe koyulur — incelik göz kararı değil, el terazisidir.</div>
+            </div>
+          </div>
+        </div>
+        <div data-tl-step class="eb-tl-step">
+          <span data-tl-dot class="eb-tl-dot"></span>
+          <div class="eb-tl-row">
+            <span data-tl-num class="eb-tl-num">06.00</span>
+            <div class="eb-tl-body">
+              <div class="eb-tl-title">Fırına girer</div>
+              <div class="eb-tl-desc">Peynir Adana usulü serilir, tepsi fırının ağzına sürülür. Üstü kızarana kadar kimse acele ettirmez.</div>
+            </div>
+          </div>
+        </div>
+        <div data-tl-step class="eb-tl-step">
+          <span data-tl-dot class="eb-tl-dot"></span>
+          <div class="eb-tl-row">
+            <span data-tl-num class="eb-tl-num">07.00</span>
+            <div class="eb-tl-body">
+              <div class="eb-tl-title">07.00'de vitrinde</div>
+              <div class="eb-tl-desc">İlk tepsi kepenkle birlikte çıkar. Sıcak sıcak dilimlenir; öğlene kalmadan yenisi gelir.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="borekler" class="eb-section eb-section--numbered">
+  <div aria-hidden="true" class="eb-section-numeral eb-section-numeral--left">02</div>
   <div class="eb-signature-wrap">
     <div data-reveal class="eb-kicker eb-kicker--center">
       <span class="eb-kicker-line"></span>
@@ -229,7 +304,8 @@
   </div>
 </div>
 
-<div id="ziyaret" class="eb-band">
+<div id="ziyaret" class="eb-band eb-section--numbered">
+  <div aria-hidden="true" class="eb-section-numeral eb-section-numeral--right">03</div>
   <div class="eb-visit-wrap">
     <div class="eb-visit-copy">
       <div data-reveal class="eb-kicker">
@@ -237,8 +313,15 @@
         <span>03 — Ziyaret</span>
       </div>
       <h2 data-reveal data-reveal-delay="100" class="eb-h2 eb-h2--band">Dükkân her sabah <em>07.00'de</em> açılır.</h2>
-      <div data-reveal data-reveal-delay="180" class="eb-hours-big">07.00 — 16.00</div>
+      <div data-reveal data-reveal-delay="180" class="eb-hours-big">07.00 — 17.00</div>
       <div data-reveal data-reveal-delay="220" class="eb-hours-sub">Pazartesi – Pazar</div>
+      <div data-reveal data-reveal-delay="250" id="eb-open-status" class="eb-open-status">
+        <span class="eb-open-dot-wrap">
+          <span id="eb-open-dot" class="eb-open-dot"></span>
+          <span id="eb-open-pulse" class="eb-open-pulse"></span>
+        </span>
+        <span id="eb-open-label"></span>
+      </div>
       <div data-reveal data-reveal-delay="280" class="eb-address-block">
         <div class="eb-address-label">Adres</div>
         <div class="eb-address-main">935 Sok. No: 4A/1 · Antalya</div>
